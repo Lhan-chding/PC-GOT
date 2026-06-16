@@ -1,0 +1,7 @@
+experiment:
+  name: realpdebench_sim2real_cylinder
+  data: realpdebench_cylinder
+  model: pcgota_lite
+  split: train
+  transfer: sim_to_real
+  tags: [phase4, sim2real]

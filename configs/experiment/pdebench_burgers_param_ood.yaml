@@ -1,0 +1,7 @@
+experiment:
+  name: pdebench_burgers_param_ood
+  data: pdebench_burgers
+  model: pcgota_lite
+  split: train
+  ood: parameter
+  tags: [phase1, dense, ood]

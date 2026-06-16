@@ -1,0 +1,9 @@
+model:
+  name: pcgota_lite
+  spatial_dims: 1
+  hidden_dim: 64
+  condition_dim: 32
+  latent_dim: 64
+  depth: 4
+  adapter_rank: 16
+  include_spectral_path: true

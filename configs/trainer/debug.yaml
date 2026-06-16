@@ -1,0 +1,25 @@
+trainer:
+  device: auto
+  precision: fp32
+  max_steps: 20
+  grad_accum_steps: 1
+  clip_grad_norm: 1.0
+  compile: false
+  deterministic: true
+  log_every: 1
+  val_every: 10
+  save_every: 20
+  num_workers: 0
+  pin_memory: false
+  persistent_workers: false
+
+optim:
+  name: adamw
+  lr: 1.0e-3
+  weight_decay: 1.0e-4
+  betas: [0.9, 0.95]
+
+scheduler:
+  name: none
+  warmup_steps: 0
+  min_lr_ratio: 1.0

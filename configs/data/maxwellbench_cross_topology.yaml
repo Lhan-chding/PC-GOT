@@ -1,0 +1,27 @@
+data:
+  name: maxwellbench
+  task: cross_topology
+  root: ./data/MaxwellBench
+  batch_size: 1
+  num_workers: 4
+  train_subsets:
+    - Transformer_2D_UU
+    - Transformer_2D_L
+    - Inductor_2D_I_gap
+  val_subsets:
+    - Inductor_2D_EI_multi
+  test_subsets:
+    - Inductor_2D_Circular_Large_Gap
+  max_cells: 80000
+  knn_fallback_k: 8
+  in_channels: 7
+  out_channels: 4
+  normalize:
+    coords: per_case_minus_one_one
+    fields: train_standard
+  categorical:
+    dataset_id: 4
+    pde_id: 5
+    task_id: 9
+    geometry_type_id: 1
+    mesh_type_id: 2

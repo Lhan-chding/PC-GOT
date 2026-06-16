@@ -1,0 +1,7 @@
+experiment:
+  name: maxwellbench_cross_topology
+  data: maxwellbench_cross_topology
+  model: pcgota_mesh
+  split: train
+  ood: cross_topology
+  tags: [phase3, fem, ood]

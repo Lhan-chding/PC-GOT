@@ -1,0 +1,21 @@
+data:
+  name: pdearena
+  task: shallow_water_2d
+  root: ./data/pdearena/ShallowWater-2D
+  file_glob: "**/*.h5"
+  array_key: ""
+  batch_size: 2
+  num_workers: 4
+  t_in: 4
+  t_out: 1
+  in_channels: 3
+  out_channels: 3
+  normalize:
+    coords: minus_one_one
+    fields: train_standard
+  categorical:
+    dataset_id: 2
+    pde_id: 3
+    task_id: 4
+    geometry_type_id: 0
+    mesh_type_id: 0

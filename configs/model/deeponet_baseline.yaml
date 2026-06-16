@@ -1,0 +1,5 @@
+model:
+  name: deeponet_baseline
+  hidden_dim: 64
+  latent_dim: 64
+  depth: 3

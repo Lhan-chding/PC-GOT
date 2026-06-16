@@ -1,0 +1,5 @@
+model:
+  name: meshgraphnet_baseline
+  hidden_dim: 64
+  message_passing_steps: 3
+  edge_dim: 4

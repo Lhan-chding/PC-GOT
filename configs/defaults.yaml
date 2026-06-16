@@ -1,0 +1,35 @@
+defaults:
+  data: synthetic_burgers
+  model: pcgota_lite
+  trainer: debug
+  experiment: smoke_synthetic
+
+seed: 1
+run_root: ./runs
+
+loss:
+  data:
+    name: relative_l2
+    weight: 1.0
+  mse:
+    weight: 0.1
+  physics:
+    enabled: true
+    weight: 0.01
+    warmup_steps: 5000
+  boundary:
+    enabled: true
+    weight: 0.1
+  rollout:
+    enabled: false
+    weight: 1.0
+    steps: 8
+  consistency:
+    resolution_weight: 0.0
+    semigroup_weight: 0.0
+    masked_weight: 0.0
+
+tta:
+  steps: 10
+  lr: 1.0e-4
+  physics_weight: 1.0

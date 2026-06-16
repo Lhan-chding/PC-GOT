@@ -1,0 +1,8 @@
+model:
+  name: pcgota_mesh
+  hidden_dim: 64
+  condition_dim: 32
+  latent_dim: 64
+  message_passing_steps: 3
+  adapter_rank: 16
+  edge_dim: 4

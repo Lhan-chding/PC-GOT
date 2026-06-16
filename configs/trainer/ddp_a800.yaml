@@ -1,0 +1,26 @@
+trainer:
+  device: cuda
+  precision: bf16
+  max_steps: 200000
+  grad_accum_steps: 1
+  clip_grad_norm: 1.0
+  compile: false
+  deterministic: false
+  distributed: true
+  log_every: 50
+  val_every: 1000
+  save_every: 5000
+  num_workers: 8
+  pin_memory: true
+  persistent_workers: true
+
+optim:
+  name: adamw
+  lr: 2.0e-4
+  weight_decay: 1.0e-4
+  betas: [0.9, 0.95]
+
+scheduler:
+  name: cosine_with_warmup
+  warmup_steps: 5000
+  min_lr_ratio: 0.05

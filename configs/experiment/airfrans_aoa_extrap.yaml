@@ -1,0 +1,7 @@
+experiment:
+  name: airfrans_aoa_extrap
+  data: airfrans_aoa
+  model: pcgota_mesh
+  split: train
+  ood: aoa
+  tags: [phase2, mesh, ood]

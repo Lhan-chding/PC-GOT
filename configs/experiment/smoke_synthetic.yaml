@@ -1,0 +1,6 @@
+experiment:
+  name: smoke_synthetic
+  data: synthetic_burgers
+  model: pcgota_lite
+  split: train
+  tags: [phase0, smoke]

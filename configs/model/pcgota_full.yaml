@@ -1,0 +1,10 @@
+model:
+  name: pcgota_full
+  spatial_dims: 2
+  hidden_dim: 128
+  condition_dim: 64
+  latent_dim: 128
+  depth: 6
+  message_passing_steps: 6
+  adapter_rank: 32
+  include_spectral_path: true

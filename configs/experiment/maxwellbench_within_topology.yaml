@@ -1,0 +1,7 @@
+experiment:
+  name: maxwellbench_within_topology
+  data: maxwellbench_transformer_2d_uu
+  model: pcgota_mesh
+  split: train
+  ood: none
+  tags: [phase3, fem]

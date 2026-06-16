@@ -1,0 +1,19 @@
+data:
+  name: airfrans
+  task: aoa
+  root: ./data/airfrans
+  batch_size: 1
+  num_workers: 4
+  max_points: 20000
+  knn_k: 8
+  in_channels: 7
+  out_channels: 4
+  normalize:
+    coords: per_case_minus_one_one
+    fields: train_standard
+  categorical:
+    dataset_id: 3
+    pde_id: 4
+    task_id: 7
+    geometry_type_id: 1
+    mesh_type_id: 1

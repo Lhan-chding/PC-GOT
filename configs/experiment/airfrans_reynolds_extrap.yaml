@@ -1,0 +1,7 @@
+experiment:
+  name: airfrans_reynolds_extrap
+  data: airfrans_reynolds
+  model: pcgota_mesh
+  split: train
+  ood: reynolds
+  tags: [phase2, mesh, ood]

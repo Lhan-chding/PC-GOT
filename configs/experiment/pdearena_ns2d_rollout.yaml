@@ -1,0 +1,7 @@
+experiment:
+  name: pdearena_ns2d_rollout
+  data: pdearena_ns2d
+  model: pcgota_lite
+  split: train
+  rollout_steps: [1, 8, 16]
+  tags: [phase1, rollout]

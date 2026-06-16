@@ -1,0 +1,7 @@
+experiment:
+  name: pdebench_darcy_ood
+  data: pdebench_darcy
+  model: pcgota_lite
+  split: train
+  ood: coefficient
+  tags: [phase1, dense, ood]

@@ -1,0 +1,17 @@
+experiment:
+  name: ablation_pcgota
+  data: airfrans_aoa
+  model: pcgota_mesh
+  split: train
+  ablations:
+    - full
+    - no_condition_tokens
+    - numeric_condition_concat_only
+    - no_geometry_encoder
+    - no_latent_operator
+    - no_film_adapter
+    - no_residual_adapter
+    - no_physics_loss
+    - no_tta
+    - adapter_tta_vs_full_model_tta
+  tags: [ablation]

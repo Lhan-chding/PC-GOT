@@ -1,0 +1,35 @@
+name: pcgota
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip
+  - numpy
+  - scipy
+  - h5py
+  - pandas
+  - pyyaml
+  - tqdm
+  - matplotlib
+  - scikit-learn
+  - networkx
+  - pip:
+      - torch>=2.3
+      - torchvision
+      - omegaconf
+      - hydra-core>=1.3
+      - einops
+      - rich
+      - pydantic>=2
+      - wandb
+      - huggingface_hub
+      - datasets
+      - airfrans
+      - neuraloperator
+      - pytest
+      - pytest-cov
+      - ruff
+      - mypy
+      - pre-commit

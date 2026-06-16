@@ -1,0 +1,7 @@
+model:
+  name: fno_baseline
+  spatial_dims: 1
+  hidden_channels: 32
+  modes: 16
+  depth: 4
+  include_coords: true
